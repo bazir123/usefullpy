@@ -49,4 +49,4 @@ for %%T in (%tasks%) do (
 )
 
 echo ---------------------------------------- >> "%logfile%"
-
+echo Completed: %DATE% %TIME% >> "%logfile%"
