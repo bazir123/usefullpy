@@ -50,3 +50,4 @@ for %%T in (%tasks%) do (
 
 echo ---------------------------------------- >> "%logfile%"
 echo Completed: %DATE% %TIME% >> "%logfile%"
+echo [?] All done. See log file:
