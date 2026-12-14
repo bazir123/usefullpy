@@ -8,3 +8,4 @@ net session >nul 2>&1
 if %errorLevel% neq 0 (
     echo [ERROR] This script must be run as Administrator.
     echo Please right-click the file and select "Run as administrator".
+    pause
