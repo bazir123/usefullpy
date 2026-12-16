@@ -10,3 +10,4 @@ if %errorLevel% neq 0 (
     echo Please right-click the file and select "Run as administrator".
     pause
     exit /b
+)
