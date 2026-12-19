@@ -12,3 +12,4 @@ if %errorLevel% neq 0 (
     exit /b
 )
 echo ============================================================
+echo  Starting Deep Disable of Windows Update Components...
