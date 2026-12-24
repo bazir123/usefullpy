@@ -17,3 +17,4 @@ echo  This will stop and disable key update and "medic" services.
 echo ============================================================
 echo.
 :: ============================================================
+::  1. STOP AND DISABLE CORE UPDATE AND MEDIC SERVICES
