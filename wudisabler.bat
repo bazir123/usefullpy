@@ -19,3 +19,4 @@ echo.
 :: ============================================================
 ::  1. STOP AND DISABLE CORE UPDATE AND MEDIC SERVICES
 :: ============================================================
+:: List of services to target
