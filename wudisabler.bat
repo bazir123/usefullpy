@@ -21,3 +21,4 @@ echo.
 :: ============================================================
 :: List of services to target
 set "SERVICES=wuauserv WaaSMedicSvc UsoSvc uhssvc"
+for %%S in (%SERVICES%) do (
