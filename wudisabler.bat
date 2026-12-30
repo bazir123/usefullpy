@@ -23,3 +23,4 @@ echo.
 set "SERVICES=wuauserv WaaSMedicSvc UsoSvc uhssvc"
 for %%S in (%SERVICES%) do (
     echo Processing service: %%S
+    sc stop "%%S" >nul 2>&1
